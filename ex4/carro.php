@@ -14,6 +14,10 @@ class Carro {
     public function getVelocidade() {
         return $this->velocidade;
     }
+
+    public function setVelocidade($velocidade) {
+        $this->velocidade = $velocidade;
+    }
 }
 
 ?>

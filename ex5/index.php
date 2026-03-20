@@ -3,6 +3,7 @@
 include 'calculadora.php';
 
 $calculadora = new Calculadora();
-echo "Soma: " . $calculadora->somar(5, 3);
-
+$calculadora->setA(5);
+$calculadora->setB(3);
+echo "Soma: " . $calculadora->somar();
 ?>

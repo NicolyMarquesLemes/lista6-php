@@ -1,16 +1,37 @@
 <?php
 
 class AlunoNota {
-public $nota;
+    private $nota, $nome, $curso;
 
-public function verificarAprovacao(){
-    if($this->nota >= 7){
-        echo "O aluno está aprovado";
-    } else {
-        echo "O aluno está reprovado";
-    }   
+    function setNota($nota){
+        $this->nota = $nota;
+    }
+
+    function setNome($nome){
+        $this->nome = $nome;
+    }
+
+    function setCurso($curso){
+        $this->curso = $curso;
+    }
+
+    function getNota(){
+        return $this->nota;
+    }
+
+    function getNome(){
+        return $this->nome;
+    }
+
+    function getCurso(){
+        return $this->curso;
+    }
+
+    public function verificarAprovacao(){
+        if($this->nota >= 7){
+            return "Aprovado";
+        } else {
+            return "Reprovado";
+        }   
+    }
 }
-
-}
-
-?>

@@ -1,18 +1,23 @@
 <?php
 
 class Lampada {
-  public $status;
-     function ligar() {
-        $this->status = "ligada";
-    }
+  private $status;
 
-    function desligar() {
-        $this->status = "desligada";
-    }
+  public function ligar() {
+    $this->status = "ligada";
+  }
+
+  public function desligar() {
+    $this->status = "desligada";
+  }
 
      public function getStatus() {
         return $this->status;
     }
+
+        public function setStatus($status) {
+            $this->status = $status;
+        }
 }
 
 ?>

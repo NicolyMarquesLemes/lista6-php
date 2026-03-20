@@ -1,10 +1,11 @@
 <?php
 
-include 'pessoa.php';
+include 'PessoaInformacao.php';
 
-$pessoa1 = new Pessoa();
-$pessoa1->nome = "Nicoly";
-$pessoa1->idade = 17;
-$pessoa1->apresentar();
+$p1 = new PessoaInformacao("Nicoly", 17, "n320992@gmail.com");
+
+echo "Nome: " . $p1->getNome() . "<br>";
+echo "Idade: " . $p1->getIdade() . "<br>";
+echo "Email: " . $p1->getEmail() . "<br>";
 
 ?>
